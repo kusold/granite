@@ -72,6 +72,7 @@
         nixpkgs-fmt
         opentofu
         ponysay
+        rclone
         restic
         rsync
         # Prompt; dotfiles' .zshrc selects it via `prompt-switch`. Package only:

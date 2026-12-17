@@ -19,5 +19,9 @@
           '')
         ];
       };
+
+      # kusold/dotfiles owns ~/.zshenv so the shell works without home-manager.
+      # It sources hm-session-vars.sh itself when home-manager is installed.
+      home.file."./.zshenv".enable = false;
     };
 }

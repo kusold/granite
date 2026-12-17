@@ -74,8 +74,8 @@
         ponysay
         restic
         rsync
-        # Prompt; dotfiles' .zshrc selects it via `prompt-switch` (config lives in
-        # dotfiles, so programs.starship is intentionally not used).
+        # Prompt; dotfiles' .zshrc selects it via `prompt-switch`. Package only:
+        # programs.starship would init it from home-manager's .zshrc instead.
         starship
         shellcheck
         sqlite-interactive

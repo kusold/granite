@@ -74,6 +74,9 @@
         ponysay
         restic
         rsync
+        # Prompt; dotfiles' .zshrc selects it via `prompt-switch` (config lives in
+        # dotfiles, so programs.starship is intentionally not used).
+        starship
         shellcheck
         sqlite-interactive
         ssh-copy-id

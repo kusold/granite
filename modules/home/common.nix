@@ -76,7 +76,7 @@
         rsync
         # Prompt; dotfiles' .zshrc selects it via `prompt-switch`. Package only:
         # programs.starship would init it from home-manager's .zshrc instead.
-        starship
+        pkgs-unstable.starship # unstable for jj (jujutsu) modules (>= 1.27)
         shellcheck
         sqlite-interactive
         ssh-copy-id

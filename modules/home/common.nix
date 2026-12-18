@@ -73,6 +73,7 @@
         nixpkgs-fmt
         opentofu
         ponysay
+        pkgs-unstable.prek # pre-commit hooks; unstable to match dotfiles' dev shell (stable is 0.3)
         rclone
         restic
         rsync

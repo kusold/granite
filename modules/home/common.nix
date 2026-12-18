@@ -55,6 +55,7 @@
         awscli2
         blazingjj
         btop
+        pkgs-unstable.chezmoi
         pkgs-unstable.defuddle
         devenv # devenv.sh; paired with programs.direnv above via `use devenv`
         fzf

@@ -88,7 +88,6 @@
         unzip
         vim
         wget
-        yadm
         yazi
         yq
 

@@ -17,9 +17,9 @@
         withPython3 = false;
       };
 
-      # Let YADM manage init.lua instead of home-manager. The neovim module
+      # Let chezmoi (kusold/dotfiles) manage init.lua instead of home-manager. The neovim module
       # writes ~/.config/nvim/init.lua whenever it generates Lua config; disabling
-      # just this file leaves the path free for YADM to own.
+      # just this file leaves the path free for chezmoi to own.
       xdg.configFile."nvim/init.lua".enable = lib.mkForce false;
 
       home.packages = with pkgs; [

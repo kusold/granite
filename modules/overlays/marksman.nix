@@ -23,16 +23,16 @@
       # source of truth for the version.
       assets = {
         marksman-macos = {
-          url = "https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-macos";
-          hash = "sha256:6a801c17b5ac0dba69787c5282b3b3bd416e66c96253fae098d311c6bbd1833b";
+          url = "https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-macos";
+          hash = "sha256:d4ac666180fa1489ac2a9018e0a767cea07805c0ffcb45890477abb4db66b7ab";
         };
         marksman-linux-x64 = {
-          url = "https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-linux-x64";
-          hash = "sha256:be5098e8213219269c47fc0d916a66fa31ce0602ec967475c722260aabf26087";
+          url = "https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-linux-x64";
+          hash = "sha256:17fefa47545f798cea8b92fe28a4a1e12c9bde016035c0f040a9cca363ca2f84";
         };
         marksman-linux-arm64 = {
-          url = "https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-linux-arm64";
-          hash = "sha256:db8e124527f7f8048e3e6c91821b9c52ef173d92c01e47d221bf1337afd962fb";
+          url = "https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-linux-arm64";
+          hash = "sha256:63ee15f8e766cdc1dc9546a15755077af7adf02b46777eb3b579e9ad1b79e7d0";
         };
       };
 

@@ -41,10 +41,5 @@ in
         pkgs.fira-code
         pkgs.source-code-pro
       ];
-
-      home.file."./bin/" = {
-        source = ../../bin;
-        recursive = true;
-      };
     };
 }

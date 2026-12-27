@@ -7,6 +7,20 @@
 - Follow the existing message style (`feat(quickshell): …`, `fix(quickshell): …`, `chore: …`).
 - At session end: commit anything left over and push the branch.
 
+## File ownership standard
+
+Config files that [kusold/dotfiles](https://github.com/kusold/dotfiles)
+(chezmoi) manages are conceded to it here: keep the `programs.*` module for
+packages and aliases, but disable the file it would write, e.g.
+`home.file."<path>".enable = false;` or
+`xdg.configFile."<path>".enable = false;` — see `zsh.nix`, `git.nix`,
+`neovim.nix`. Never add a `home.file` entry for a path chezmoi targets
+(both managers writing one path makes `home-manager switch` fail).
+Machine-specific files dotfiles doesn't manage (ghostty, hypr, quickshell)
+stay here. Dotfiles carries the other half: chezmoi sources
+hm-session-vars.sh from this repo's profiles so nothing is lost by the
+concession.
+
 ## Landing the Plane (Session Completion)
 
 **When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.

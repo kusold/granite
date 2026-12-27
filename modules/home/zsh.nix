@@ -3,25 +3,15 @@
 { ... }:
 {
   flake.modules.homeManager.zsh =
-    { lib, ... }:
+    { ... }:
     {
-      programs.zsh = {
-        enable = true;
-        completionInit = ""; # compinit handled by belak/zsh-utils in custom .zshrc
-        shellAliases = { }; # aliases handled in custom .zshrc
-        initContent = lib.mkMerge [
-          (lib.mkBefore ''
-            export ZDOTDIR=''${ZDOTDIR:-~/.config/zsh}
-            . ''${ZDOTDIR}/.zshenv
-          '')
-          (lib.mkAfter ''
-            . ''${ZDOTDIR}/.zshrc
-          '')
-        ];
-      };
+      programs.zsh.enable = true;
 
-      # kusold/dotfiles owns ~/.zshenv so the shell works without home-manager.
-      # It sources hm-session-vars.sh itself when home-manager is installed.
+      # Ownership standard (see AGENTS.md): kusold/dotfiles (chezmoi) owns the
+      # shell bootstrap files. Its ~/.zshenv sets ZDOTDIR and sources
+      # hm-session-vars.sh itself, so zsh then reads $ZDOTDIR/.zshrc and
+      # $ZDOTDIR/.zprofile — home-manager never writes ~/.zshenv or ~/.zshrc.
       home.file."./.zshenv".enable = false;
+      home.file."./.zshrc".enable = false;
     };
 }

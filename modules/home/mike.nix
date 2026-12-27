@@ -35,7 +35,6 @@ in
           kompose
           kustomize
           mosh
-          prek
           resticprofile
           sops
           wakeonlan
